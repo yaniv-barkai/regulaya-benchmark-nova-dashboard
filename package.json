@@ -1,0 +1,9 @@
+{
+  "name": "nova-dashboard-benchmark",
+  "private": true,
+  "version": "0.0.0-benchmark",
+  "description": "Vulnerable fixture for Regulaya review benchmarks — do not deploy",
+  "dependencies": {
+    "lodash": "4.17.4"
+  }
+}
